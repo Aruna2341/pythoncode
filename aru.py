@@ -1,6 +1,6 @@
 from netmiko import ConnectHandler
  
-#First create the device object using a dictionary
+
 CSR = {
     "device_type": "cisco_ios",
     "ip": "sandbox-iosxe-latest-1.cisco.com",
@@ -19,4 +19,5 @@ print (output)
  
 # Finally close the connection
 net_connect.disconnect()
+
 
